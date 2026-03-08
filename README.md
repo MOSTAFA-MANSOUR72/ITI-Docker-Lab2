@@ -1,6 +1,7 @@
 # ITI-Docker-Lab3
 
-Problem 1:
+## Problem 1:
+
 1- create networks & a simple flask app 
 <img width="1363" height="237" alt="Screenshot from 2026-03-08 22-41-40" src="https://github.com/user-attachments/assets/2c6b94b7-0b85-4534-bf3e-4415b88433a6" />
 2- create nginx container on net1
